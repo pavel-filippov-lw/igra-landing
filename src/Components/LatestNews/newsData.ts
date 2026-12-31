@@ -3,6 +3,7 @@ import news26Image from './assets/news26.jpg'
 import news27Image from './assets/news27.jpg'
 import news28Image from './assets/news28.jpg'
 import news29Image from './assets/news29.jpg'
+import news30Image from './assets/news30.jpg'
 import news23Image from './assets/news23.jpg'
 import news24Image from './assets/news24.jpg'
 import news18Image from './assets/news18.jpg'
@@ -38,6 +39,15 @@ export interface NewsItem {
 }
 
 export const newsItems: NewsItem[] = [
+  {
+    image: news30Image,
+    tag: "Update",
+    title: "Happy 2027!",
+    description: "In 2026 Igra connected Kaspa to stablecoins, trading, credit markets and staking, and the DAO now governs the exit bridge and the incident registry. In 2027: more decentralization, post-quantum cryptography, and research into more utility for $IGRA.",
+    link: "https://x.com/Igra_Labs/status/2138672964971196463",
+    imageFit: 'contain',
+    imagePosition: 'center',
+  },
   {
     image: news28Image,
     tag: "Update",
